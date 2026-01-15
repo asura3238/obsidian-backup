@@ -1,0 +1,64 @@
+# Obsidian
+## 워크스페이스 (개인 레이아웃)
+.obsidian/workspace.json
+.obsidian/workspace-*.json
+.obsidian/workspace*.json
+.obsidian/workspaces.json
+**/workspace*.json
+
+## 캐시 및 임시 파일
+.obsidian/cache
+.obsidian/cache/
+
+## 플러그인 데이터 (필요시 주석 해제하여 포함)
+# .obsidian/plugins/*/data.json
+
+## 핫키 (개인 설정)
+# .obsidian/hotkeys.json
+
+# Smart Connections / Smart Composer 데이터베이스
+.smart-env/
+.smtcmp_*/
+*.smtcmp_vector_db.tar.gz
+
+# Obsidian Trash
+.Trash/
+
+# iCloud 동기화 파일
+.icloud
+*.icloud
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+
+# 임시 파일
+*.tmp
+*.temp
+*~
+*.swp
+*.swo
+
+# 로그 파일
+*.log
+
+# 백업 파일
+*.bak
+*.backup
+
+# 충돌 파일 (클라우드 동기화)
+*conflicted copy*
+*(Conflict)*
+
+.obsidian/plugins/smart-composer/
